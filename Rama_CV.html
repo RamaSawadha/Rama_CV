@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Rama Issam Al-Sawadha</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #0077b6, #0096c7);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            animation: fadeInDown 1s ease-in-out;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        header h2 {
+            font-weight: normal;
+            margin-top: 5px;
+            font-size: 1.2em;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        h3 {
+            color: #0077b6;
+            border-bottom: 2px solid #90e0ef;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background: #e0f7fa;
+            padding: 8px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            background-color: #0077b6;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+        .contact p {
+            background: #f1f1f1;
+            padding: 8px;
+            border-radius: 5px;
+            margin: 5px 0;
+        }
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rama Issam Al-Sawadha</h1>
+        <h2>Computer Science Student - Mutah University</h2>
+    </header>
+
+    <section>
+        <h3>About Me</h3>
+        <p>
+            I am a third-year Computer Science student at Mutah University with a passion for programming 
+            and software development. Skilled in multiple programming languages and technologies, 
+            I am eager to expand my practical experience and contribute to innovative projects.
+        </p>
+    </section>
+
+    <section>
+        <h3>Skills</h3>
+        <ul>
+            <li>programming Language: C++, VB.NET, Opengl, Java, Python.</li>
+            <li>Web Development: HTML, CSS, JavaScript, PHP.</li>
+            <li>Databases: MySQL, SQL Server.</li>
+            <li>Basics: Computer Networks, Operating Systems, Software Engineering.</li>
+            <li>Strong teamwork and communication skills.</li>
+            <li>Fast learner and adaptable to new environments.</li>
+            <li>Time management and meeting deadlines.</li>
+            <li>Problem-solving and analytical thinking.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Education</h3>
+        <p>
+            Bachelor of Computer Science - Mutah University<br>
+            Third Year
+        </p>
+    </section>
+
+    <section class="contact">
+        <h3>Contact Information</h3>
+        <p>📞 Phone: 0781100270</p>
+        <p>📧 Email: ramasawadha2004@gmail.com</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Rama Issam Al-Sawadha - All Rights Reserved
+    </footer>
+
+    <script>
+        // Scroll reveal effect
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            const triggerBottom = window.innerHeight * 0.85;
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if(sectionTop < triggerBottom) {
+                    section.classList.add('show');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
